@@ -7,6 +7,20 @@ registration integration. Both libraries are independent of SharpClaw.
 - `Monstertacle.SharpQrs.AspNetCore`: explicit DI registration and scope-aware lazy
   handler resolution; depends only on the core and DI abstractions.
 
+## Install from NuGet
+
+Prerelease `0.2.0-alpha.2` contains assemblies for both .NET 10 and .NET 11.
+Install the package for your composition style. The integration package also
+references the core.
+
+```bash
+dotnet add package Monstertacle.SharpQrs --version 0.2.0-alpha.2
+# For ASP.NET Core DI integration
+dotnet add package Monstertacle.SharpQrs.AspNetCore --version 0.2.0-alpha.2
+```
+
+See the [verified release record](docs/releases/0.2.0-alpha.2.md).
+
 ## Build and verify
 
 Install .NET SDKs **11.0.100** and **10.0.403** (including both runtime sets)

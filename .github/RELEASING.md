@@ -74,6 +74,7 @@ was not established. Record only values compared with their public source, and d
 before the producer artefact expires.
 
 - [0.2.0-alpha.1](../docs/releases/0.2.0-alpha.1.md)
+- [0.2.0-alpha.2](../docs/releases/0.2.0-alpha.2.md)
 
 The earlier 0.1.0-alpha.1 publication has no release record.
 
@@ -82,7 +83,7 @@ The earlier 0.1.0-alpha.1 publication has no release record.
 After indexing, consumers can install the integration with:
 
 ```bash
-dotnet add package Monstertacle.SharpQrs.AspNetCore --version 0.1.0-alpha.1
+dotnet add package Monstertacle.SharpQrs.AspNetCore --version 0.2.0-alpha.2
 ```
 
 The core is a package dependency. Standalone consumers can install
